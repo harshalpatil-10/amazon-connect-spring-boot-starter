@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: amazon-connect-basic-app
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+amazon:
+  connect:
+    enabled: true
+    region: ${AWS_REGION:us-east-1}
+    instance-id: ${AMAZON_CONNECT_INSTANCE_ID:}
+    instance-arn: ${AMAZON_CONNECT_INSTANCE_ARN:}
