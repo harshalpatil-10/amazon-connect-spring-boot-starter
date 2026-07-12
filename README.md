@@ -21,9 +21,9 @@ Spring Cloud AWS ships starters for many AWS services, but not Amazon Connect. T
 
 ## Compatibility
 
-This starter targets **Spring Boot 3.x** (currently tested with **Spring Boot 3.3.7**) and uses the **Jakarta EE (`jakarta.*`)** namespace introduced with Spring Boot 3.
+This starter targets **Spring Boot 3.x** and uses the **Jakarta EE (`jakarta.*`)** namespace introduced with Spring Boot 3.
 
-It is intended for Spring Boot 3 applications and is not compatible with Spring Boot 2.x, which uses the legacy `javax.*` namespace.
+The project currently uses **Spring Boot 3.3.7** as its parent version and is intended for Spring Boot 3 applications. It is not compatible with Spring Boot 2.x, which uses the legacy `javax.*` namespace.
 
 ## Configuration
 
